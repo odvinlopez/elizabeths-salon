@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elizabeth's · Barber &amp; Beauty Salón</title>
+<meta name="description" content="Elizabeth's Barber &amp; Beauty Salón en Bladensburg, MD: cortes, color, trenzas, peinados de 15 años, uñas, cejas y pestañas. Reserva por WhatsApp.">
+<meta name="claude:search" content="Sitio web de una barbería y salón de belleza en Bladensburg, Maryland, con logo plateado sobre fondo azul marino. Un muro 3D de piezas se voltea en cascada para mostrar los servicios; abajo hay lista de servicios, galería de fotos que se abren en grande y video, horario con estado abierto o cerrado, dirección con enlace al mapa y un botón de WhatsApp siempre visible para reservar. Incluye enlace a TikTok y páginas de privacidad, términos y cookies.">
+<link rel="preload" href="fonts/cinzel-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Elizabeth's Barber & Beauty Salón","telephone":"+1-240-501-3540",
+"address":{"@type":"PostalAddress","streetAddress":"4826 Annapolis Rd","addressLocality":"Bladensburg","addressRegion":"MD","postalCode":"20710","addressCountry":"US"},
+"openingHoursSpecification":[
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"10:00","closes":"20:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"09:00","closes":"20:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"17:00"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="#inicio">Elizabeth's</a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Galería</a>
+    <a href="#horario">Horario</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="top-wa wa-link" href="#" target="_blank" rel="noopener">
+    <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+    <span class="wa-num">+1 (240) 501-3540</span>
+  </a>
+</header>
+
+<section class="hero" id="inicio">
+  <h1 class="sr-only">Elizabeth's Barber &amp; Beauty Salón</h1>
+  <img class="hero-logo" src="assets/fondo.jpg" alt="Logo de Elizabeth's Barber &amp; Beauty Salón" width="1254" height="1254">
+  <div class="hero-cta">
+    <a class="cta wa-link" href="#" target="_blank" rel="noopener">Reserva tu cita por WhatsApp</a>
+    <a class="cta ghost" href="#servicios">Ver servicios</a>
+  </div>
+</section>
+
+<main id="contenido">
+  <section class="hinge" id="servicios" aria-labelledby="t-serv">
+    <h2 class="h2" id="t-serv">Nuestros servicios</h2>
+    <div class="stage" id="stage" tabindex="0" role="group" aria-roledescription="carrusel"
+         aria-label="Servicios. Usa las flechas del teclado para navegar.">
+      <img class="fallback" id="fallback" alt="" hidden>
+    </div>
+    <div class="controls">
+      <div class="caption" aria-live="polite">
+        <span class="name" id="name">Corte de caballero</span>
+        <span class="count" id="count">01 / 11</span>
+      </div>
+      <div class="buttons">
+        <button class="btn" id="prev" type="button" aria-label="Servicio anterior">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <button class="btn" id="play" type="button" aria-label="Pausar">
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+        </button>
+        <button class="btn" id="next" type="button" aria-label="Servicio siguiente">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="cats" id="cats"></div>
+  </section>
+
+  <section class="band" id="galeria" aria-labelledby="t-gal">
+    <h2 class="h2" id="t-gal">Nuestro trabajo</h2>
+    <div class="gallery" id="gallery">
+      <figure class="g-item g-video">
+        <video id="vid" src="assets/fotos/trenzas-video.mp4" poster="assets/fotos/trenzas.jpg" muted loop playsinline preload="metadata" aria-label="Video: trenzas rojas con rizos"></video>
+        <button class="btn vid-btn" id="vidBtn" type="button" aria-label="Reproducir video" data-paused="true">
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+        </button>
+        <figcaption>Trenzas</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band split" id="horario" aria-labelledby="t-hor">
+    <div class="card hours">
+      <h2 class="h2" id="t-hor">Horario</h2>
+      <p class="status" id="status"></p>
+      <ul class="hours-list" id="hours"></ul>
+      <p class="tz">Hora del Este (EE. UU.)</p>
+    </div>
+
+    <div class="card contact" id="contacto">
+      <h2 class="h2">Reserva tu cita</h2>
+      <p>Escríbenos por WhatsApp y te damos tu horario.</p>
+      <a class="cta wa-link" href="#" target="_blank" rel="noopener">WhatsApp +1 (240) 501-3540</a>
+
+      <h3 class="h3">Visítanos</h3>
+      <address class="addr">4826 Annapolis Rd<br>Bladensburg, MD 20710</address>
+      <a class="cta ghost maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=4826%20Annapolis%20Rd%2C%20Bladensburg%2C%20MD%2020710" target="_blank" rel="noopener">Cómo llegar<span class="sr-only"> (abre Google Maps en otra pestaña)</span></a>
+
+      <h3 class="h3">Síguenos en TikTok</h3>
+      <a class="tiktok" id="tiktok" href="https://www.tiktok.com/@samantamg483" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M22.5 3h-4.3v17.4a3.9 3.9 0 1 1-3.9-3.9c.4 0 .8 0 1.1.2v-4.4a8.2 8.2 0 1 0 7.1 8.1v-8.8a10 10 0 0 0 5.6 1.7V9a5.6 5.6 0 0 1-5.6-6z"/></svg>
+        <span><strong>Elizabeth</strong><br>@samantamg483</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="brand">Elizabeth's</span>
+  <span>Barber &amp; Beauty Salón · © 2026</span>
+  <span>4826 Annapolis Rd, Bladensburg, MD 20710</span>
+  <nav class="legal" aria-label="Información legal">
+    <a href="privacidad.html">Política de privacidad</a>
+    <a href="terminos.html">Términos y condiciones</a>
+    <a href="cookies.html">Política de cookies</a>
+  </nav>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="Foto en grande">
+  <figure class="lb-fig">
+    <img id="lbImg" alt="">
+    <figcaption><span id="lbCap"></span> <span class="lb-count" id="lbCount"></span></figcaption>
+  </figure>
+  <button class="btn lb-close" id="lbClose" type="button" aria-label="Cerrar">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="btn lb-prev" id="lbPrev" type="button" aria-label="Foto anterior">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <button class="btn lb-next" id="lbNext" type="button" aria-label="Foto siguiente">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+</dialog>
+
+<a class="wa-float wa-link" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al +1 (240) 501-3540">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  <span class="wa-float-txt">WhatsApp</span>
+</a>
+
+<script type="module" src="site.js"></script>
+<script type="module" src="hinge.js"></script>
+</body>
+</html>
